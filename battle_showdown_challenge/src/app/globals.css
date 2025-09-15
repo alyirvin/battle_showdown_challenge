@@ -1,3 +1,58 @@
+@keyframes snowman-throw-transform {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(-600px, 0px) scale(1.2) rotate(20deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-600px, 0px) scale(0.7) rotate(30deg);
+  }
+}
+.animate-snowman-throw {
+  animation: snowman-throw-transform 1s cubic-bezier(0.4,0,0.2,1) forwards;
+}
+@keyframes snowman-move-info {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  10% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  90% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+}
+.animate-snowman-move-info {
+  animation: snowman-move-info 1.2s cubic-bezier(0.4,0,0.2,1);
+}
+@keyframes jack-throw-transform {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) scale(1) rotate(0deg);
+  }
+  80% {
+    opacity: 1;
+    transform: translate(600px, 0px) scale(1.2) rotate(-20deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(600px, 0px) scale(0.7) rotate(-30deg);
+  }
+}
+.animate-jack-throw {
+  animation: jack-throw-transform 1s cubic-bezier(0.4,0,0.2,1) forwards;
+}
 @import "tailwindcss";
 
 :root {
