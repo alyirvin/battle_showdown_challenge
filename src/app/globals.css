@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* --background: #0a0a0a; */
+    /* --foreground: #ededed; */
+  }
+}
+
+@keyframes move-left {
+  0% {
+    right: 0;
+  }
+  100% {
+    right:100%;
+  }
+}
+
+@keyframes move-right {
+  0% {
+    left: 0;
+  }
+  100% {
+    left:100%;
+  }
+}
+
+.fireball {
+  width: 70%;
+  animation: move-left 1s linear forwards;
+  position: absolute;
+  right: 0;
+}
+
+.fireballR {
+  width: 70%;
+  animation: move-right 1s linear forwards;
+  position: absolute;
+  left: 0;
+}
+
+.rock {
+  width: 70%;
+  animation: move-right 1s linear forwards;
+  position: absolute;
+  left: 0;
+}
+
+.water {
+  width: 70%;
+  animation: move-right 1s linear forwards;
+  position: absolute;
+  left: 0;
+}
+
+.air {
+  width: 70%;
+  animation: move-right 1s linear forwards;
+  position: absolute;
+  left: 0;
+}
+
+body {
+  background-image: url(../../public/background.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: bottom;
+  font-family: Arial, Helvetica, sans-serif;
+  color: white
+}
